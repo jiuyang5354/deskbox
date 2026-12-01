@@ -1,0 +1,64 @@
+name: 🐛 Bug 报告
+description: 报告 DeskBox 使用中遇到的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你花时间填写这份 Bug 报告！请尽量提供详细信息，方便我们定位问题。
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请清楚描述遇到的问题
+      placeholder: 发生了什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤
+      description: 请描述如何重现该问题
+      placeholder: |
+        1. 打开 DeskBox
+        2. 执行某个操作
+        3. 观察到异常现象
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 你期望发生什么？
+    validations:
+      required: false
+
+  - type: input
+    id: os_version
+    attributes:
+      label: 操作系统版本
+      description: 例如 Windows 11 23H2（x64）
+      placeholder: Windows 10/11 版本号
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: DeskBox 版本
+      description: 可在安装目录或关于页面查看
+      placeholder: 例如 0.1.0
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志或截图
+      description: 如有报错信息、截图，请粘贴在此处
+    validations:
+      required: false
